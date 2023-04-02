@@ -17,7 +17,7 @@ A planned extension to train is to treat 'bare' train words like: ")", "}{" (but
 ## Strings
 A string is treated as one word with its spaces and everything. If it is not explicitly read with word the interpreter treat it as a literal. Strings can have prefix that parse in to the word followed by a single tick ie: ."string" parse to .', string. Yes - You can define ." that don't need a space between it and the string. When a string prefix is called as part of a string it is implicitly immediate as the string is immediate.
 
-Postfix to a string currently disappear silently. They are planned to be flags controlling quoting and stuff. However it would be nice to integrate strings in train but it is not decided how - leading candidate is a . (dot) to tie the train together after a string (and its flags) a" funky string"r.that{is}part"of a train" parsing into the train: a', '.that{, }part' but nothing implemented yet.
+Postfix to a string currently disappear silently. They are planned to be flags controlling quoting and stuff. However it would be nice to integrate strings in train but it is not decided how - leading candidate is a . (dot) to tie the train together after a string (and its flags) a" funky string"r.that{is}part"of a train" parsing into the train: a' word '.that{ ... }part' word - but nothing implemented yet.
 
 ### Decorators
 A string can be decorated by "<>|\*#" matching on ether side like: <|"one string"|> or \*<\*"one more"\*>\*. That way it is possible to quote anything. They are removed by the parser so if You define .' You can call it as .<"a "string" with quotes"> to avoid the quotes messing it up.
