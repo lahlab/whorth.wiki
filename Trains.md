@@ -12,9 +12,9 @@ The parser also match the parentheses and complain if they are unbalanced. To se
 
 The parser use a parser stack (pst) that is available to store status shared by a train. When a word is executed by the text interpreter/compiler the train status belonging to it is at the top of pst. The above example contain two trains:
 
-> `like{ ... }following( ... )`
+1. `like{ ... }following( ... )`
 
-> `[ ... ]into`
+2. `[ ... ]into`
 
 The individual word is called in the order they appear in the source but each word have access to the trains own private place to store status - it actually make it simpler to extend WHORTH then standard FORTH!
 
