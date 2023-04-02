@@ -18,9 +18,13 @@ A planned extension to train is to treat 'bare' train words like: ")", "}{" (but
 A string is treated as one word with its spaces and everything. If it is not explicitly read with word the interpreter treat it as a literal. Strings can have prefix that parse in to the word followed by a single tick ie: ."string" parse to .', string. Yes - You can define ." that don't need a space between it and the string. When a string prefix is called as part of a string it is implicitly immediate as the string is immediate.
 
 Postfix to a string currently disappear silently. They are planned to be flags controlling quoting and stuff. However it would be nice to integrate strings in train but it is not decided how - leading candidate is a . (dot) to tie the train together after a string (and its flags).
+
 > `a" funky string"r.that{is}part"of a train"`
+
 parsing into the train:
+
 > `a' word '.that{ ... }part' word`
+
 But nothing implemented yet.
 
 ### Decorators
