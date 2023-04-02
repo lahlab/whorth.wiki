@@ -7,7 +7,7 @@ WHORTH is inspired by FORTH. mainly early FORTH - think FORTH79 and earlier (I'm
 
 3. **Simplicity:** Keep it simple. Most what modern FORTH call naive assumptions should hold true for compiling. Duck typing will complicate things a bit but it should be in predictable ways. Optimization should be a separate step and may throw everything of.
 
-4. **Risky mode:** WHORTH will have a risky mode. Words like @ and ! that access/manipulate memory will by risky (overloaded version that us (index buffer) instead of (addr) must not be risky if buffer is bound checked). Any word defined in risky mode will be risky unless explicitly flagged SAFE. Memory corruption bugs are a pain and limiting the amount of code needed to debug those issues is a good thing.
+4. **Risky mode:** WHORTH will have a risky mode. Words like @ and ! that access/manipulate memory will by risky (overloaded version that use (index buffer) instead of (addr) must not be risky if buffer is bound checked). Any word defined in risky mode will be risky unless explicitly flagged SAFE. Memory corruption bugs are a pain and limiting the amount of code needed to debug those issues is a good thing.
 
 5. **Blue sky:** Some loos plans adding array programming and declarative (logic) programming features (built on the features duck typing demand anyway).
 
