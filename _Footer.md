@@ -1,1 +1,1 @@
-[CODE](https://github.com/lahlab/whorth) | [PROJECT](https://github.com/users/lahlab/projects/1) | [LaH](https://github.com/lahlab) - The WHORTH institutionalized patient for life
+[CODE](https://github.com/lahlab/whorth) | [DISCUSS](https://github.com/lahlab/whorth/discussions) | [LaH](https://github.com/lahlab) - The WHORTH institutionalized patient for life
