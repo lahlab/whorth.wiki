@@ -1,0 +1,16 @@
+# WHORTH, vision and FORTH
+WHORTH is inspired by FORTH. mainly early FORTH - think FORTH79 and earlier (I'm old enough). But it also try to bring new stuff to the table and are different enough that code compability with standard FORTH is not a meaningful target. Still try to avoid using standard FORTH names for something different without good reason (avoiding unnecessary confusion is a good thing). Here follow some of the visions of WHORTH:
+
+1. **[Trains]:** WHORTH have a slightly different word parsing. See [Trains](separate page).
+
+2. **Duck typing:** WHORTH use duck typing. Currently Pythons right of but is planed to keep something similar implemented in more efficient ways. Manly duck typing should be a thing for the text interpreter / compiler - compiled words should have concrete types. That means adding mechanism for word overloading, concepts and probably to some extent generic words. Details to be worked out later.
+
+3. **Simplicity:** Keep it simple. Most what modern FORTH call naive assumptions should hold true for compiling. Duck typing will complicate things a bit but it should be in predictable ways. Optimization should be a separate step and may throw everything of.
+
+4. **Blue sky:** Some loos plans adding array programming and declarative (logic) programming features (built on the features duck typing demand anyway).
+
+5. **Portability:** As much as possible of WHORTH should have a WHORTH implementation to make porting easy (there may also be target specific native alternative for speed). WHORTH should have target compiling features (considering everything else then the running environment a target - whether the same platform or not). All to make porting easy. The platforms I will focus on are probably Python, WASM and js as it's needed to use WASM on the web.
+
+6. **Interactivity:** WHORTH should be designed to primarily be used interactively. Rich documentation should be at the prompt including tutorials. Introspection, searching and choosing imports, editing and updating code... all should be comfortably done from the prompt. When target compiling it should be possible to opt out thou because sometimes small cod size matter.
+
+7. **WhorthPedia:** Try to create something better then how libs work today. Based on word for word or paragraph for paragraph (WHORTH's take on clasical FORTH blocks - a few related word). Pretty blue sky this one to.
