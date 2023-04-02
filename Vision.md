@@ -7,10 +7,12 @@ WHORTH is inspired by FORTH. mainly early FORTH - think FORTH79 and earlier (I'm
 
 3. **Simplicity:** Keep it simple. Most what modern FORTH call naive assumptions should hold true for compiling. Duck typing will complicate things a bit but it should be in predictable ways. Optimization should be a separate step and may throw everything of.
 
-4. **Blue sky:** Some loos plans adding array programming and declarative (logic) programming features (built on the features duck typing demand anyway).
+4. **Risky mode:** WHORTH will have a risky mode. Words like @ and ! that access/manipulate memory will by risky (overloaded version that us (index buffer) instead of (addr) must not be risky if buffer is bound checked). Any word defined in risky mode will be risky unless explicitly flagged SAFE. Memory corruption bugs are a pain and limiting the amount of code needed to debug those issues is a good thing.
 
-5. **Portability:** As much as possible of WHORTH should have a WHORTH implementation to make porting easy (there may also be target specific native alternative for speed). WHORTH should have target compiling features (considering everything else then the running environment a target - whether the same platform or not). All to make porting easy. The platforms I will focus on are probably Python, WASM and js (as it's needed to use WASM on the web).
+5. **Blue sky:** Some loos plans adding array programming and declarative (logic) programming features (built on the features duck typing demand anyway).
 
-6. **Interactivity:** WHORTH should be designed to primarily be used interactively. Rich documentation should be at the prompt including tutorials. Introspection, searching and choosing imports, editing and updating code... all should be comfortably done from the prompt. When target compiling it should be possible to opt out thou because sometimes small cod size matter.
+6. **Portability:** As much as possible of WHORTH should have a WHORTH implementation to make porting easy (there may also be target specific native alternative for speed). WHORTH should have target compiling features (considering everything else then the running environment a target - whether the same platform or not). All to make porting easy. The platforms I will focus on are probably Python, WASM and js (as it's needed to use WASM on the web).
 
-7. **WhorthPedia:** Try to create something better then how libs work today. Based on word for word or paragraph for paragraph (WHORTH's take on clasical FORTH blocks - a few related word). This will probably include some distributed possible P2P networking features. Pretty blue sky this one to.
+7. **Interactivity:** WHORTH should be designed to primarily be used interactively. Rich documentation should be at the prompt including tutorials. Introspection, searching and choosing imports, editing and updating code... all should be comfortably done from the prompt. When target compiling it should be possible to opt out thou because sometimes small cod size matter.
+
+8. **WhorthPedia:** Try to create something better then how libs work today. Based on word for word or paragraph for paragraph (WHORTH's take on clasical FORTH blocks - a few related word). This will probably include some distributed possible P2P networking features. Pretty blue sky this one to.
