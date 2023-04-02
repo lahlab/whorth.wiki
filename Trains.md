@@ -1,5 +1,5 @@
 # WHORTH trains
-Worth's parsing is slightly different then FORTH. It is still word based but in addition to space it also break words on the inside of parentheses "{[()]}" and it also is aware of strings with double ticks ie: "double quotes".
+WHORTH's parsing is slightly different then FORTH's. It is still word based but in addition to space it also break words on the inside of parentheses "{[()]}" and it also is aware of strings with double ticks ie: "double quotes".
 
 ## Parentheses train
 Lets start with a simple example:
