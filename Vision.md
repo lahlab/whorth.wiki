@@ -13,4 +13,4 @@ WHORTH is inspired by FORTH. mainly early FORTH - think FORTH79 and earlier (I'm
 
 6. **Interactivity:** WHORTH should be designed to primarily be used interactively. Rich documentation should be at the prompt including tutorials. Introspection, searching and choosing imports, editing and updating code... all should be comfortably done from the prompt. When target compiling it should be possible to opt out thou because sometimes small cod size matter.
 
-7. **WhorthPedia:** Try to create something better then how libs work today. Based on word for word or paragraph for paragraph (WHORTH's take on clasical FORTH blocks - a few related word). Pretty blue sky this one to.
+7. **WhorthPedia:** Try to create something better then how libs work today. Based on word for word or paragraph for paragraph (WHORTH's take on clasical FORTH blocks - a few related word). This will probably include some distributed possible P2P networking features. Pretty blue sky this one to.
