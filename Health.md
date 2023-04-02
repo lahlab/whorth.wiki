@@ -8,4 +8,4 @@ Since then I have quite intensely tried coding to recover. Neuroplasticity is a 
 
 This is the first project reaching some interesting level. It is a good bit too ambitious for me right now but I plan on keeping improving. Anyhow, giving up is pointless!
 
-**Note:** if You get a exhaustion depression when You really shouldn't - Make sure to check up sleep apnea. It's can be quite devastating to go with a decade to long or so - trust me.
+**Note:** if You get a exhaustion depression when You really shouldn't - Make sure to check up sleep apnea. It's can be quite devastating to go with a decade too long or so - trust me.
