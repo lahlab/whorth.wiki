@@ -1,7 +1,7 @@
 # WHORTH, vision and FORTH
 WHORTH is inspired by FORTH. mainly early FORTH - think FORTH79 and earlier (I'm old enough). But it also try to bring new stuff to the table and are different enough that code compability with standard FORTH is not a meaningful target. Still try to avoid using standard FORTH names for something different without good reason (avoiding unnecessary confusion is a good thing). Here follow some of the visions of WHORTH:
 
-1. **[Trains]:** WHORTH have a slightly different word parsing. See [Trains](separate page).
+1. **[[Trains]]:** WHORTH have a slightly different word parsing. See [[Trains](separate page)].
 
 2. **Duck typing:** WHORTH use duck typing. Currently Pythons right of but is planed to keep something similar implemented in more efficient ways. Manly duck typing should be a thing for the text interpreter / compiler - compiled words should have concrete types. That means adding mechanism for word overloading, concepts and probably to some extent generic words. Details to be worked out later.
 
