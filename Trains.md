@@ -12,6 +12,8 @@ The parser also match the parentheses and complain if they are unbalanced. To se
 
 The parser use a parser stack (pst) that is available to store status shared by a train. When a word is executed by the text interpreter/compiler the train status belonging to it is at the top of pst. The above example contain two trains: "like{ ... }following( ... )" and "[ ... ]into". The individual word is called in the order they appear in the source but each word have access to the trains own private place to store status - it actually make it simpler to extend WHORTH then standard FORTH!
 
+A planned extension to train is to treat 'bare' tokens like: ")", "}{" (but not opening one) differently. Giving the train's pst entry place for hooks for function to call for the bare option allowing slicker trains. In an if{ ... }then train the "if{" can set "}then" as the hook for "}" so you can write just if{ ... } (defining "}" directly is obviously a bad idea because many trains would want to do that).
+
 ## Strings
 A string is treated as one word with its spaces and everything. If it is not explicitly read with word the interpreter treat it as a literal. Strings can have prefix that parse in to the word followed by a single tick ie: ."string" parse to .', string. Yes - You can define ." that don't need a space between it and the string. When a string prefix is called as part of a string it is implicitly immediate as the string is immediate.
 
