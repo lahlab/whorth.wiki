@@ -6,7 +6,7 @@ Lets start with a simple example:
 
 > `Some text like{this is [broken up ]into words in }following(way)`
 
-> some, text, like{, this, is, [, broken, up, ]into, words, in, }following(, way, )
+> `some, text, like{, this, is, [, broken, up, ]into, words, in, }following(, way, )`
 
 The parser also match the parentheses and complain if they are unbalanced. To separately (not as part of a train) refer to or define a word containing parentheses You must quote them ie: "like{", "[", "}following(".
 
