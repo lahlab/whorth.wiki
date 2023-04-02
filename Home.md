@@ -2,7 +2,7 @@
 
 [[Vision]]: WHORTH's vision and how it relate to FORTH.
 
-[[Trains]]: explain Whorth's extra parsing tricks.
+[[Trains]]: explain WHORTH's extra parsing tricks.
 
 [[Health]]: Short health background for the curious.
 
