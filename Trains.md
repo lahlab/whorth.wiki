@@ -22,5 +22,5 @@ Postfix to a string currently disappear silently. They are planned to be flags c
 ### Decorators
 A string can be decorated by "<>|\*#" matching on ether side like: <|"one string"|> or \*<\*"one more"\*>\*. That way it is possible to quote anything. They are removed by the parser so if You define .' You can call it as .<"a "string" with quotes"> to avoid the quotes messing it up.
 
-### Comments
+### Comments and documentation
 If a strings decorator contains at leas one # it is considered a comment and silently dropped from the input stream unless it have a prefix. If it have a prefix the prefix turn in to a word with #' added and the comment turn in to a word as any other string. The word D#' is defined that add documentation to the latest defined word ie: D#"some documentation."# or D<<##"some more screaming documentation."##>>. Prefixes for comments are meant for stuff like that but nothing stop You from using it for any string stuff. 
