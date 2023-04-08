@@ -28,7 +28,9 @@ Postfix to a string are flags to the parser / interpreter / compiler. So far onl
 ### Format strings
 Posfix f and F make a string format as pythons new f"{}" formatting and take the parameters from the stack with top element first. f do formatting at runtime and compile at compile time. F always do formatting so You can do formatting at compile time. You can use both f and F on the same string. Formatting of strings are nondestructive to the stack, values are read from the stack but not consumed. That make them useful to print traces as they have no side effects. It do lead to allot of drop thou. Some alternative form is thought about loosely (fl/Fl to consume a list of the stack and fd/Fd to consume a dict). Her follows an example of a format string using both f and F:
 
-> `"Compile time known" ":{}"   : log (i >)   ."LOG: {1}{0}!"fF  drop ;   drop drop`
+> `"Compile time known" ":{}"   : log (i >)   ."LOG: {1}{0}!"fF  drop ;   drop drop
+<w> 5 log
+LOG: Compile time known:5!`
 
 It would be nice to integrate strings in train but it is not decided how as the flags kind of get in the way - leading candidate is a . (dot) to tie the train together after a string (and its flags).
 
