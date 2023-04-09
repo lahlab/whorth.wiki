@@ -15,3 +15,7 @@ The mild copyleft is not only to protect all our freedom but in particular contr
 MPL 2.0 mostly protects from that. What people can do is to turn there improved versions in to a GPL variant with a little trickery. That is still sharing and will benefit parts of the community. If the original contributor can't comply with the GPL it still kind of unfair thou, at least if someone competing with them us it. But it seams not to be possible to do better and still be compatible with GPL - Witch also is part of the goal.
 
 It is at least way better then the 'permissive' licenses out there!
+
+## Readline
+
+WHORTH currently use readline in python that may (depending on how Your python is compiled) be GPL code. That's no problem for now as WHORTH are only for play. In the long run writing similar functionality in WHORTH is probably a good idea to bring the functionality wherever WHORTH go.
