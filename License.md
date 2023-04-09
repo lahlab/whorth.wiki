@@ -18,4 +18,4 @@ It is at least way better then the 'permissive' licenses out there!
 
 ## Readline
 
-WHORTH currently use readline in python that may (depending on how Your python is compiled) be GPL code. That's no problem for now as WHORTH are only for play. In the long run writing similar functionality in WHORTH is probably a good idea to bring the functionality wherever WHORTH go.
+WHORTH currently use readline in python that may (depending on how Your python is compiled) be GPL code. That's no problem for now as WHORTH are only for play (it may bee no problem at all as there are alternative implementations - ask someone else). In the long run writing similar functionality in WHORTH is probably a good idea anyway to bring the functionality wherever WHORTH go.
