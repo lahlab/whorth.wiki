@@ -8,7 +8,7 @@ Still up for sugestions.
 
 ## Licensing goals
 
-Mild copyleft. People should be able to use the WHORTH code, change the WHORTH code, mix it with any code they like, build the program they want and use and distribute there program on the terms they like. Only on the condition they share back any changes they do to the WHORTH code itself and preserve the same rights to others on the WHORTH code.
+Mild copyleft. People should be able to use the WHORTH code, change the WHORTH code, mix it with any code they like, build the program they want and use and distribute there program on the terms they like. Only on the condition they share back any changes they do to the WHORTH code itself and preserve the same rights to others on that WHORTH code.
 
 The mild copyleft is not only to protect all our freedom but in particular contributor from unfair competition. There's nothing to do about free riders but they are always one step behind. But if a competitor take a contributors code, improve it and compete with an edge over the contributor whose code they used - That is unfair and stuff that can hurt the spirit of sharing in an community.
 
