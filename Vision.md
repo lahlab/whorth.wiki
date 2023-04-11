@@ -22,3 +22,5 @@ Stack values get a bit anonymous at times. This can be used for environment stuf
 9. **WhorthPedia:** Try to create something better then how libs work today. Based on word for word or paragraph for paragraph (WHORTH's take on clasical FORTH blocks - a few related word). This will probably include some distributed possible P2P networking features. Pretty blue sky this one to.
 
 10. **Concrete:** WHORTH should not hide the concrete platform, it should be accessible. Vertical transparency is important. Possibly platform specific stuff will be flagged risky but **not** hidden.
+
+Some of this things are addressed by standard FORTH, but starting over from scratch and building on trains, duck typing etc I think it can be done better. It is at least worth an attempt.
